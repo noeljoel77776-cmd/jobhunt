@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>{{NAME}} — CV</title>
+<style>
+  @page { size: A4; margin: 14mm 15mm; }
+  * { box-sizing: border-box; }
+  body { font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; font-size: 10.3pt; line-height: 1.38; color: #1a1a1a; margin: 0; }
+  header { border-bottom: 3px solid #1d4ed8; padding-bottom: 8px; margin-bottom: 10px; }
+  h1 { font-size: 21pt; margin: 0; letter-spacing: .2px; }
+  .title { font-size: 12pt; color: #1d4ed8; font-weight: 600; margin: 2px 0 4px; }
+  .contact { font-size: 9.4pt; color: #444; }
+  .contact span + span::before { content: " · "; color: #f5b800; font-weight: 700; }
+  h2 { font-size: 10.5pt; text-transform: uppercase; letter-spacing: 1px; color: #1d4ed8; border-bottom: 1px solid #d6dbe6; padding-bottom: 2px; margin: 12px 0 6px; }
+  .item { margin-bottom: 7px; page-break-inside: avoid; }
+  .row { display: flex; justify-content: space-between; gap: 10px; }
+  .role { font-weight: 700; }
+  .meta { color: #555; font-size: 9.4pt; white-space: nowrap; }
+  .sub { color: #444; font-style: italic; font-size: 9.6pt; }
+  ul { margin: 3px 0 0 0; padding-left: 16px; }
+  li { margin: 1px 0; }
+  .skills p { margin: 2px 0; }
+  .skills b { display: inline-block; min-width: 92px; }
+  p { margin: 0; }
+</style></head>
+<body>
+<!--
+  FILL-IN GUIDE (job-apply agent):
+  - Replace every {{...}}. Repeat the .item blocks as needed; delete unused ones.
+  - Order: Summary → Skills → Projects → Experience → Education (projects before experience for backend roles).
+  - Use the job description's own wording for skills you genuinely have. Never add a skill not in profile.md / the CV.
+  - Keep it to 1 page if possible, 2 max. Plain text only (no icons, tables or images) so ATS can parse it.
+-->
+<header>
+  <h1>{{NAME}}</h1>
+  <div class="title">{{HEADLINE}}</div>
+  <div class="contact"><span>{{LOCATION}}</span><span>{{PHONE}}</span><span>{{EMAIL}}</span><span>{{GITHUB_OR_PORTFOLIO}}</span></div>
+</header>
+
+<h2>Summary</h2>
+<p>{{SUMMARY_3_SENTENCES_TAILORED}}</p>
+
+<h2>Technical Skills</h2>
+<div class="skills">
+  <p><b>{{SKILL_GROUP}}</b> {{SKILLS_MOST_RELEVANT_FIRST}}</p>
+</div>
+
+<h2>Projects</h2>
+<div class="item">
+  <div class="row"><span class="role">{{PROJECT_NAME}}</span><span class="meta">{{PROJECT_STACK_SHORT}}</span></div>
+  <ul><li>{{PROJECT_BULLET}}</li></ul>
+</div>
+
+<h2>Experience</h2>
+<div class="item">
+  <div class="row"><span class="role">{{JOB_TITLE}} — {{EMPLOYER}}</span><span class="meta">{{DATES}}</span></div>
+  <div class="sub">{{JOB_LOCATION}}</div>
+  <ul><li>{{JOB_BULLET}}</li></ul>
+</div>
+
+<h2>Education</h2>
+<div class="item">
+  <div class="row"><span class="role">{{QUALIFICATION}} — {{INSTITUTION}}</span><span class="meta">{{YEARS}}</span></div>
+</div>
+
+<h2>Languages</h2>
+<p>{{LANGUAGES}}</p>
+</body></html>

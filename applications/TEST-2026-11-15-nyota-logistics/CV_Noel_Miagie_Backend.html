@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Noel Joel Miagie — CV</title>
+<style>
+  @page { size: A4; margin: 11mm 14mm; }
+  * { box-sizing: border-box; }
+  body { font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; font-size: 10pt; line-height: 1.33; color: #1a1a1a; margin: 0; }
+  header { border-bottom: 3px solid #1d4ed8; padding-bottom: 8px; margin-bottom: 10px; }
+  h1 { font-size: 21pt; margin: 0; letter-spacing: .2px; }
+  .title { font-size: 12pt; color: #1d4ed8; font-weight: 600; margin: 2px 0 4px; }
+  .contact { font-size: 9.4pt; color: #444; }
+  .contact span + span::before { content: " · "; color: #f5b800; font-weight: 700; }
+  h2 { font-size: 10.5pt; text-transform: uppercase; letter-spacing: 1px; color: #1d4ed8; border-bottom: 1px solid #d6dbe6; padding-bottom: 2px; margin: 9px 0 5px; }
+  .item { margin-bottom: 7px; page-break-inside: avoid; }
+  .row { display: flex; justify-content: space-between; gap: 10px; }
+  .role { font-weight: 700; }
+  .meta { color: #555; font-size: 9.4pt; white-space: nowrap; }
+  .sub { color: #444; font-style: italic; font-size: 9.6pt; }
+  ul { margin: 3px 0 0 0; padding-left: 16px; }
+  li { margin: 1px 0; }
+  .skills p { margin: 2px 0; }
+  .skills b { display: inline-block; min-width: 108px; }
+  p { margin: 0; }
+</style></head>
+<body>
+<header>
+  <h1>Noel Joel Miagie</h1>
+  <div class="title">Backend Developer (Python / FastAPI)</div>
+  <div class="contact"><span>Mbezi, Dar es Salaam, Tanzania (open to remote)</span><span>+255 688 466 332</span><span>noeljoel7776@hotmail.com</span></div>
+</header>
+
+<h2>Summary</h2>
+<p>Python backend developer who builds REST APIs with FastAPI, PostgreSQL and Alembic migrations, tested with pytest and shipped in Docker. Built KAZI, a Tanzanian labour marketplace where one FastAPI API serves both a Next.js web app and a Flutter mobile app. Hands-on background in GPS vehicle-tracking systems from etrack Solutions in Dar es Salaam, and comfortable working in East Africa time.</p>
+
+<h2>Technical Skills</h2>
+<div class="skills">
+  <p><b>Backend</b> Python, FastAPI, REST API design, SQLAlchemy 2 (async), Pydantic v2, Alembic migrations</p>
+  <p><b>Databases</b> PostgreSQL, MySQL, MongoDB</p>
+  <p><b>Testing &amp; Ops</b> pytest, Docker, Git/GitHub, Linux</p>
+  <p><b>Clients</b> Flutter (Riverpod, go_router, Dio), Next.js, React, TypeScript, Node.js</p>
+  <p><b>Also</b> Odoo (ERP) development, PHP/Laravel, AI-assisted development and MCP/agent tooling</p>
+</div>
+
+<h2>Projects</h2>
+<div class="item">
+  <div class="row"><span class="role">KAZI — on-demand labour marketplace for Tanzania</span><span class="meta">FastAPI · PostgreSQL · Alembic · pytest · Docker</span></div>
+  <ul>
+    <li>Designed and built the REST API in FastAPI with async SQLAlchemy 2, Pydantic v2 and PostgreSQL; schema changes managed with Alembic migrations.</li>
+    <li>One API serves two clients: a Next.js 16 / TypeScript / Tailwind web app and a Flutter mobile app (Riverpod, go_router, Dio).</li>
+    <li>Role-based access for 4 user types (customer, worker, agent, admin), each with its own panel.</li>
+    <li>Media uploads behind a pluggable storage backend; API covered by pytest and run in Docker.</li>
+  </ul>
+</div>
+<div class="item">
+  <div class="row"><span class="role">WordPress MCP server</span><span class="meta">Node.js · REST</span></div>
+  <ul><li>MCP server exposing 28 WordPress REST tools to AI agents; used it to build a tour-booking site with Stripe payments.</li></ul>
+</div>
+
+<h2>Experience</h2>
+<div class="item">
+  <div class="row"><span class="role">IT Technician — etrack Solutions</span><span class="meta">Sep 2021 – Nov 2021</span></div>
+  <div class="sub">Dar es Salaam, Tanzania</div>
+  <ul>
+    <li>Installed and integrated backend infrastructure, GPS hardware and software for vehicle-tracking systems.</li>
+    <li>System testing, QA and maintenance across client deployments.</li>
+    <li>Scoped enhancements with the developers from client requirements; wrote user manuals.</li>
+    <li>Advised clients on requirements alongside the sales team, from discovery to support.</li>
+  </ul>
+</div>
+<div class="item">
+  <div class="row"><span class="role">Designer &amp; Developer — Beytech</span><span class="meta"></span></div>
+  <ul><li>Built software features end-to-end, from visual assets to front-end and backend logic.</li></ul>
+</div>
+<div class="item">
+  <div class="row"><span class="role">Graphic Designer — Ataande &amp; Advisors</span><span class="meta"></span></div>
+  <div class="sub">International client base (Remote)</div>
+  <ul><li>Thumbnails, workbooks, branded materials and video editing for an international client base.</li></ul>
+</div>
+
+<h2>Education</h2>
+<div class="item"><div class="row"><span class="role">Diploma in ICT — University of Dar es Salaam Computing Centre</span><span class="meta">2020 – 2023</span></div></div>
+<div class="item"><div class="row"><span class="role">Certificate in ICT — University of Dar es Salaam Computing Centre</span><span class="meta">2018 – 2019</span></div></div>
+<div class="item"><div class="row"><span class="role">CSEE — Longido High School, Arusha</span><span class="meta">2013 – 2016</span></div></div>
+
+<h2>Languages &amp; Referee</h2>
+<p><b>Languages:</b> Swahili (native), English (professional)</p>
+<p><b>Referee:</b> Elihuruma Lazaro, Managing Director, etrack Solutions Ltd — +255 789 006 464, info@etrack.co.tz</p>
+</body></html>

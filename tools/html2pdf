@@ -1,0 +1,6 @@
+#!/bin/zsh
+# usage: html2pdf input.html output.pdf  — renders with headless Chrome (A4, no header/footer)
+in="${1:A}"; out="${2:A}"
+"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new --disable-gpu --no-pdf-header-footer \
+  --user-data-dir="$(mktemp -d)" --print-to-pdf="$out" "file://$in" >/dev/null 2>&1
+[[ -s "$out" ]] && echo "$out" || { echo "PDF failed" >&2; exit 1; }
